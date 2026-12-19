@@ -1,92 +1,12 @@
 {
   "shows": {
-    "PRHN|259424|20261219|GOLD + 3D GlassL": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "08:00 AM",
-      "date": "20261219",
-      "cat": "GOLD + 3D GlassL",
-      "price": "400.00",
-      "status": "0"
-    },
-    "PRHN|259478|20261219| EXECUTIVE + 3D Glass": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "08:00 AM",
-      "date": "20261219",
-      "cat": " EXECUTIVE + 3D Glass",
-      "price": "325.00",
-      "status": "1"
-    },
-    "PRHN|260073|20261219| EXECUTIVE + 3D Glass": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "08:20 AM",
-      "date": "20261219",
-      "cat": " EXECUTIVE + 3D Glass",
-      "price": "325.00",
-      "status": "1"
-    },
-    "PRHN|260314|20261219| EXECUTIVE + 3D Glass": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "10:55 AM",
-      "date": "20261219",
-      "cat": " EXECUTIVE + 3D Glass",
-      "price": "325.00",
-      "status": "1"
-    },
-    "PRHN|260329|20261219| EXECUTIVE + 3D Glass": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "11:20 AM",
-      "date": "20261219",
-      "cat": " EXECUTIVE + 3D Glass",
-      "price": "325.00",
-      "status": "1"
-    },
-    "PRHN|260389|20261219| EXECUTIVE + 3D Glass": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "01:55 PM",
-      "date": "20261219",
-      "cat": " EXECUTIVE + 3D Glass",
-      "price": "325.00",
-      "status": "2"
-    },
-    "PRHN|259426|20261219|GOLD + 3D GlassL": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "02:15 PM",
-      "date": "20261219",
-      "cat": "GOLD + 3D GlassL",
-      "price": "400.00",
-      "status": "0"
-    },
-    "PRHN|260330|20261219| EXECUTIVE + 3D Glass": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "02:20 PM",
-      "date": "20261219",
-      "cat": " EXECUTIVE + 3D Glass",
-      "price": "325.00",
-      "status": "2"
-    },
-    "PRHN|260372|20261219| EXECUTIVE + 3D Glass": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "05:00 PM",
-      "date": "20261219",
-      "cat": " EXECUTIVE + 3D Glass",
-      "price": "325.00",
-      "status": "2"
-    },
-    "PRHN|260331|20261219| EXECUTIVE + 3D Glass": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "05:20 PM",
-      "date": "20261219",
-      "cat": " EXECUTIVE + 3D Glass",
-      "price": "325.00",
-      "status": "2"
-    },
     "PRHN|260390|20261219| EXECUTIVE + 3D Glass": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "08:00 PM",
       "date": "20261219",
       "cat": " EXECUTIVE + 3D Glass",
       "price": "325.00",
-      "status": "2"
+      "status": "1"
     },
     "PRHN|260332|20261219| EXECUTIVE + 3D Glass": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -94,7 +14,7 @@
       "date": "20261219",
       "cat": " EXECUTIVE + 3D Glass",
       "price": "325.00",
-      "status": "2"
+      "status": "1"
     },
     "PRHN|259428|20261219|GOLD + 3D GlassL": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -102,7 +22,7 @@
       "date": "20261219",
       "cat": "GOLD + 3D GlassL",
       "price": "400.00",
-      "status": "0"
+      "status": "1"
     },
     "PRHN|260374|20261219| EXECUTIVE + 3D Glass": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -110,7 +30,7 @@
       "date": "20261219",
       "cat": " EXECUTIVE + 3D Glass",
       "price": "325.00",
-      "status": "2"
+      "status": "1"
     },
     "PRHN|260333|20261219| EXECUTIVE + 3D Glass": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -118,55 +38,7 @@
       "date": "20261219",
       "cat": " EXECUTIVE + 3D Glass",
       "price": "325.00",
-      "status": "2"
-    },
-    "ALUC|7048|20261219|3D PLATINUM": {
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "10:00 AM",
-      "date": "20261219",
-      "cat": "3D PLATINUM",
-      "price": "390.00",
-      "status": "0"
-    },
-    "ALUC|7048|20261219|3D GOLD": {
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "10:00 AM",
-      "date": "20261219",
-      "cat": "3D GOLD",
-      "price": "335.00",
-      "status": "0"
-    },
-    "ALUC|8061|20261219|3D PLATINUM": {
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "01:20 PM",
-      "date": "20261219",
-      "cat": "3D PLATINUM",
-      "price": "390.00",
-      "status": "0"
-    },
-    "ALUC|8061|20261219|3D GOLD": {
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "01:20 PM",
-      "date": "20261219",
-      "cat": "3D GOLD",
-      "price": "335.00",
-      "status": "0"
-    },
-    "ALUC|8062|20261219|3D PLATINUM": {
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:35 PM",
-      "date": "20261219",
-      "cat": "3D PLATINUM",
-      "price": "390.00",
-      "status": "0"
-    },
-    "ALUC|8062|20261219|3D GOLD": {
-      "venue": "ALLU Cinemas: Kokapet",
-      "time": "04:35 PM",
-      "date": "20261219",
-      "cat": "3D GOLD",
-      "price": "335.00",
-      "status": "0"
+      "status": "1"
     },
     "ALUC|8063|20261219|3D PLATINUM": {
       "venue": "ALLU Cinemas: Kokapet",
@@ -182,7 +54,7 @@
       "date": "20261219",
       "cat": "3D GOLD",
       "price": "335.00",
-      "status": "1"
+      "status": "0"
     },
     "ALUC|7051|20261219|3D PLATINUM": {
       "venue": "ALLU Cinemas: Kokapet",
@@ -207,7 +79,11 @@
     "20261221": "AVAILABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
-    "20261224": "NOT_OPEN",
-    "20261225": "NOT_OPEN"
+    "20261225": "AVAILABLE",
+    "20261226": "AVAILABLE",
+    "20261227": "AVAILABLE",
+    "20261228": "AVAILABLE",
+    "20261229": "AVAILABLE",
+    "20261230": "AVAILABLE"
   }
 }
